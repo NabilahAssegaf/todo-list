@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple To‑Do — 2 Kolom Drag</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" role="application" aria-labelledby="appTitle">
+    <header class="top">
+      <h1 id="appTitle">To‑Do List</h1>
+      <p class="subtitle">Seret tugas antar kolom untuk menandai selesai / aktif</p>
+    </header>
+
+    <section class="composer">
+      <input id="taskInput" type="text" placeholder="Tambahkan tugas baru..." aria-label="Tambah tugas">
+      <button id="addTaskBtn" aria-label="Tambah">Tambah</button>
+    </section>
+
+    <section class="board" aria-live="polite">
+      <div class="col" id="colActive" aria-label="Tugas aktif">
+        <h2 class="col-title">Aktif</h2>
+        <ul id="activeList" class="task-list"></ul>
+        <p id="emptyActive" class="empty">Belum ada tugas aktif.</p>
+      </div>
+
+      <div class="col" id="colDone" aria-label="Tugas selesai">
+        <h2 class="col-title">Selesai</h2>
+        <ul id="doneList" class="task-list"></ul>
+        <p id="emptyDone" class="empty">Belum ada tugas selesai.</p>
+      </div>
+    </section>
+
+    <footer class="footer">Nabilah Assegaf</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
